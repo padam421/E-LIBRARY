@@ -10,14 +10,19 @@ assignees: ""
 
 What should this feature help users do?
 
-## Proposed Experience
+## Proposed experience
 
-Describe how it should work.
+Describe how it should work, step by step if possible.
 
-## Why It Matters
+## Who benefits
 
-Explain the value for readers, admins, SEO, payments, or performance.
+<!-- Readers, admins, SEO/discoverability, payments, performance, accessibility… -->
 
-## Extra Context
+## Alternatives considered
 
-Add screenshots, examples, or references if helpful.
+Any other approach you thought about?
+
+## Extra context
+
+Add mockups, examples, or references if helpful. Do not include copyrighted
+book files or any secrets.

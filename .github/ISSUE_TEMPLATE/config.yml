@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Live site
+    url: https://e-library-c9t.pages.dev/
+    about: Try E-Library before reporting an issue.
+  - name: Security issues
+    url: https://github.com/padam421/E-LIBRARY/blob/main/SECURITY.md
+    about: Please report vulnerabilities privately as described in SECURITY.md — do not open a public issue.

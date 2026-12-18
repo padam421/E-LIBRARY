@@ -2,11 +2,14 @@
 .DS_Store
 Thumbs.db
 .vscode/
+.idea/
+*.swp
 
 # Dependencies
+node_modules/
 **/node_modules/
 
-# Environment files
+# Environment files — never commit real values
 .env
 .env.*
 !.env.example
@@ -17,6 +20,7 @@ Thumbs.db
 # Secrets / credentials
 **/*firebase-key*.json
 **/*service-account*.json
+**/*serviceAccount*.json
 **/*.pem
 **/*.key
 **/*.p12
@@ -29,26 +33,41 @@ npm-debug.log*
 yarn-debug.log*
 yarn-error.log*
 pnpm-debug.log*
+logs/
 
 # Build / coverage / tool output
 coverage/
 dist/
 build/
-playwright-report/
-playwright-*.png
 .nyc_output/
 .wrangler/
 .vercel/
 .netlify/
+.cache/
+
+# Test artifacts
+playwright-report/
+test-results/
+playwright-*.png
+test-artifacts/
+
+# Python (docs tooling)
+__pycache__/
+*.pyc
+
+# Database backups / local exports
+db-backups/
+*.sql.gz
+*.dump
 
 # Local reports / generated artifacts
 tree.json
 b_files.txt
 Website_Code_Analysis_Report.*
-test-artifacts/
 PDF-Library-Backup-*/
 
-# Archives and local exports
+# Archives (note: already-tracked academic deliverables under output/ are
+# intentionally committed and are not affected by these rules)
 *.zip
 *.7z
 *.rar
