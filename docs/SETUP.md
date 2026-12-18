@@ -19,7 +19,7 @@ npm install
 ## 3. Create Backend Environment File
 
 ```powershell
-Copy-Item .env.example .env
+Copy-Item .env.example .env   # bash: cp .env.example .env
 ```
 
 Edit:
@@ -43,7 +43,7 @@ DB_PASSWORD=change_me
 DB_NAME=pdf_library
 DB_SSL=false
 GOOGLE_CLIENT_ID=your_google_web_client_id
-OWNER_ADMIN_EMAIL=padamkishore90@gmail.com
+OWNER_ADMIN_EMAIL=owner@example.com
 SESSION_TOKEN_SECRET=replace_with_a_long_random_secret
 ```
 
@@ -125,7 +125,7 @@ http://127.0.0.1:3000/api/health
 The owner email is configured by:
 
 ```env
-OWNER_ADMIN_EMAIL=padamkishore90@gmail.com
+OWNER_ADMIN_EMAIL=owner@example.com
 ```
 
 When that Google account signs in, the backend treats it as owner/admin.

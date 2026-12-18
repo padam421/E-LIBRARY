@@ -6,30 +6,38 @@ labels: bug
 assignees: ""
 ---
 
+## Area
+
+<!-- e.g. homepage / PDF reader / EPUB reader / admin / payments / support / AI assistant / SEO pages -->
+
 ## Problem
 
 Describe what went wrong.
 
-## Steps To Reproduce
+## Steps to reproduce
 
 1.
 2.
 3.
 
-## Expected Behavior
+## Expected behaviour
 
 What should have happened?
 
-## Actual Behavior
+## Actual behaviour
 
 What happened instead?
 
-## Device / Browser
+## Environment
 
+- Page / URL:
 - Device:
-- Browser:
+- Browser and version:
 - Screen size:
+- Signed in? (yes/no — do not share your email or any token)
 
-## Screenshots Or Logs
+## Screenshots or logs
 
-Paste screenshots or relevant logs here. Do not paste secrets.
+Paste screenshots or relevant console errors here. **Do not paste secrets,
+`.env` values, payment details, or private data.** For security issues, see
+SECURITY.md instead of opening a public issue.
